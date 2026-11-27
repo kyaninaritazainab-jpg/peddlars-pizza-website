@@ -1,0 +1,384 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fffdf8;
+  color: #25251f;
+}
+
+:root {
+  --green: #173d2c;
+  --red: #bd3028;
+  --cream: #fff7e9;
+}
+
+.navbar {
+  background: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 15px #0000000c;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--green);
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+
+.logo span,
+footer span {
+  color: var(--red);
+}
+
+.navbar nav {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.navbar nav a:hover {
+  color: var(--red);
+}
+
+.nav-btn,
+.primary-btn {
+  background: var(--red);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 580px;
+  background:
+    linear-gradient(90deg, #101b13e8, #101b1350),
+    url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1600');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 70px 9%;
+  color: white;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.tagline {
+  color: var(--red);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+}
+
+.hero .tagline {
+  color: #ffb8a4;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 7vw, 78px);
+  line-height: 1.12;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #e8b96e;
+}
+
+.hero-content > p:not(.tagline) {
+  line-height: 1.8;
+  margin-bottom: 30px;
+  color: #eee;
+}
+
+.intro {
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.intro h2,
+.menu-section h2,
+.deals-section h2,
+.contact-section h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin-bottom: 15px;
+  color: var(--green);
+}
+
+.intro > p:last-child,
+.contact-section > p:not(.tagline) {
+  color: #777;
+  line-height: 1.8;
+}
+
+.menu-section,
+.deals-section {
+  padding: 75px 7%;
+  text-align: center;
+  background: var(--cream);
+}
+
+.menu-grid,
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.food-card,
+.deal-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 5px 22px #0000000b;
+  transition: transform .3s;
+}
+
+.food-card:hover,
+.deal-card:hover {
+  transform: translateY(-7px);
+}
+
+.food-card img,
+.deal-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.card-info {
+  padding: 20px;
+}
+
+.card-info h3,
+.deal-card h3 {
+  color: var(--green);
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.card-info p,
+.deal-card p {
+  color: #777;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-bottom strong {
+  color: var(--red);
+}
+
+.card-bottom button,
+.checkout-btn {
+  border: none;
+  background: var(--green);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.deals-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.deal-card {
+  padding-bottom: 20px;
+}
+
+.deal-card h3,
+.deal-card p {
+  margin-left: 18px;
+  margin-right: 18px;
+}
+
+.cart-section {
+  max-width: 700px;
+  margin: 70px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px #00000010;
+}
+
+.cart-section h2 {
+  color: var(--green);
+  margin-bottom: 20px;
+}
+
+#cart-items {
+  margin-bottom: 20px;
+  line-height: 2;
+}
+
+#cart-items button {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.cart-section h3 {
+  margin-bottom: 20px;
+}
+
+.checkout-btn {
+  background: var(--red);
+}
+
+.social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 30px 15px;
+}
+
+.social-buttons a,
+.contact-section a {
+  background: var(--green);
+  color: white;
+  text-decoration: none;
+  padding: 13px 23px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.social-buttons a:first-child {
+  background: #188c50;
+}
+
+.social-buttons a:last-child {
+  background: var(--red);
+}
+
+.contact-section {
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.contact-section a {
+  display: inline-block;
+  margin-top: 25px;
+  background: var(--red);
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  background: var(--green);
+  color: white;
+}
+
+footer h2 {
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+footer p {
+  font-size: 12px;
+  margin-top: 8px;
+  color: #ddd;
+}
+
+@media (max-width: 900px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 15px 5%;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .navbar nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .navbar nav a {
+    font-size: 11px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav-btn {
+    padding: 9px 13px;
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 480px;
+    padding: 50px 7%;
+  }
+
+  .menu-section,
+  .deals-section {
+    padding: 60px 5%;
+  }
+
+  .menu-grid,
+  .deals-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .food-card img,
+  .deal-card img {
+    height: 220px;
+  }
+
+  .cart-section {
+    margin: 40px 5%;
+    padding: 22px;
+  }
+
+  .social-buttons {
+    flex-wrap: wrap;
+  }
+}
