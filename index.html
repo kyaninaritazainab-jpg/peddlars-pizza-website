@@ -4,16 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Peddlars Pizza | Food & Good Times</title>
-  <meta name="description" content="Discover delicious pizza, burgers, fries and pasta at Peddlars Pizza.">
+  <title>Peddlars Pizza | Delicious Moments</title>
+  <meta name="description" content="Explore delicious pizza, creamy pasta, juicy burgers and refreshing drinks at Peddlars Pizza.">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header class="navbar">
-  <a href="#" class="logo">PEDDLARS<span>.</span></a>
-
+  <a href="#home" class="logo">PEDDLARS<span>.</span></a>
   <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
@@ -21,75 +19,105 @@
     <a href="#deals">Deals</a>
     <a href="#contact">Contact</a>
   </nav>
-
-  <a href="#menu" class="nav-btn">Order Now</a>
+  <a href="#menu" class="nav-btn">Explore Menu</a>
 </header>
 
 <section class="hero" id="home">
   <div class="hero-content">
-    <p class="tagline">FRESH • TASTY • DELICIOUS</p>
-    <h1>Good Food.<br><span>Good Mood.</span></h1>
-    <p>Discover your favourite flavours, made for every craving.</p>
-    <a href="#menu" class="primary-btn">Explore Menu</a>
+    <p class="tagline">GOOD FOOD. GREAT MOMENTS.</p>
+    <h1>Every Bite<br><span>Feels Special.</span></h1>
+    <p>From cheesy pizzas to creamy pasta, discover flavours worth coming back for.</p>
+    <a href="#menu" class="primary-btn">Discover Our Menu</a>
   </div>
 </section>
 
 <section class="intro" id="about">
   <p class="tagline">WELCOME TO PEDDLARS</p>
   <h2>Made for your cravings.</h2>
-  <p>Great food, great taste and unforgettable moments.</p>
+  <p>Delicious food, beautiful moments and flavours made to be enjoyed.</p>
 </section>
 
 <section class="menu-section" id="menu">
-  <p class="tagline">OUR MENU</p>
-  <h2>Something Delicious</h2>
+  <p class="tagline">FRESH FROM OUR MENU</p>
+  <h2>Our Customer Favourites</h2>
+  <p class="section-description">A little something for every craving.</p>
 
   <div class="menu-grid">
 
     <div class="food-card">
-      <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=700" alt="Pizza">
+      <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=900" alt="Cheesy pizza">
       <div class="card-info">
-        <h3>Special Pizza</h3>
-        <p>Delicious pizza loaded with flavour.</p>
+        <span class="food-category">PIZZA</span>
+        <h3>Special Cheesy Pizza</h3>
+        <p>Loaded with cheese and delicious toppings.</p>
         <div class="card-bottom">
           <strong>Rs. 1200</strong>
-          <button onclick="addToCart('Special Pizza',1200)">Add +</button>
+          <button onclick="addToCart('Special Cheesy Pizza',1200)">Add +</button>
         </div>
       </div>
     </div>
 
     <div class="food-card">
-      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700" alt="Burger">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900" alt="Juicy burger">
       <div class="card-info">
-        <h3>Classic Burger</h3>
-        <p>A satisfying bite full of flavour.</p>
+        <span class="food-category">BURGERS</span>
+        <h3>Classic Juicy Burger</h3>
+        <p>A delicious burger packed with flavour.</p>
         <div class="card-bottom">
           <strong>Rs. 650</strong>
-          <button onclick="addToCart('Classic Burger',650)">Add +</button>
+          <button onclick="addToCart('Classic Juicy Burger',650)">Add +</button>
         </div>
       </div>
     </div>
 
     <div class="food-card">
-      <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=700" alt="Fries">
+      <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=900" alt="Creamy pasta">
       <div class="card-info">
-        <h3>Crispy Fries</h3>
-        <p>Golden and crispy potato fries.</p>
-        <div class="card-bottom">
-          <strong>Rs. 350</strong>
-          <button onclick="addToCart('Crispy Fries',350)">Add +</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="food-card">
-      <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700" alt="Pasta">
-      <div class="card-info">
-        <h3>Creamy Pasta</h3>
-        <p>Rich and creamy pasta goodness.</p>
+        <span class="food-category">PASTA</span>
+        <h3>Creamy White Sauce Pasta</h3>
+        <p>Rich, creamy and delicious pasta goodness.</p>
         <div class="card-bottom">
           <strong>Rs. 750</strong>
-          <button onclick="addToCart('Creamy Pasta',750)">Add +</button>
+          <button onclick="addToCart('Creamy White Sauce Pasta',750)">Add +</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=900" alt="Golden fries">
+      <div class="card-info">
+        <span class="food-category">SIDES</span>
+        <h3>Golden Crispy Fries</h3>
+        <p>Perfectly crispy and golden potato fries.</p>
+        <div class="card-bottom">
+          <strong>Rs. 350</strong>
+          <button onclick="addToCart('Golden Crispy Fries',350)">Add +</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=900" alt="Refreshing fruit drink">
+      <div class="card-info">
+        <span class="food-category">DRINKS</span>
+        <h3>Refreshing Fruit Drink</h3>
+        <p>A colourful and refreshing drink.</p>
+        <div class="card-bottom">
+          <strong>Rs. 300</strong>
+          <button onclick="addToCart('Refreshing Fruit Drink',300)">Add +</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=900" alt="Chocolate milkshake">
+      <div class="card-info">
+        <span class="food-category">SHAKES</span>
+        <h3>Chocolate Milkshake</h3>
+        <p>Thick, chocolatey and full of goodness.</p>
+        <div class="card-bottom">
+          <strong>Rs. 450</strong>
+          <button onclick="addToCart('Chocolate Milkshake',450)">Add +</button>
         </div>
       </div>
     </div>
@@ -98,27 +126,28 @@
 </section>
 
 <section class="deals-section" id="deals">
-  <p class="tagline">SPECIAL COMBOS</p>
-  <h2>Good Food, Better Deals</h2>
-
+  <p class="tagline">MADE FOR SHARING</p>
+  <h2>Special Combo Moments</h2>
   <div class="deals-grid">
+
     <div class="deal-card">
-      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700" alt="Pizza combo">
-      <h3>Pizza Combo</h3>
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900" alt="Pizza combo">
+      <h3>Pizza Lovers Combo</h3>
       <p>A delicious treat for pizza lovers.</p>
     </div>
 
     <div class="deal-card">
-      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=700" alt="Burger combo">
-      <h3>Burger Combo</h3>
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=900" alt="Burger combo">
+      <h3>Burger Feast</h3>
       <p>Your favourite burger experience.</p>
     </div>
 
     <div class="deal-card">
-      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700" alt="Friends combo">
-      <h3>Friends Combo</h3>
-      <p>Make every gathering more delicious.</p>
+      <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=900" alt="Refreshing drinks">
+      <h3>Friends Gathering</h3>
+      <p>Good food and refreshing drinks together.</p>
     </div>
+
   </div>
 </section>
 
@@ -132,14 +161,14 @@
 </section>
 
 <section class="social-buttons">
-  <a href="https://wa.me/923351725725" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a href="https://wa.me/923351725725" target="_blank" rel="noopener">💬 Order on WhatsApp</a>
   <a href="https://www.instagram.com/peddlarspizza/" target="_blank" rel="noopener">📸 Instagram</a>
 </section>
 
 <section class="contact-section" id="contact">
-  <p class="tagline">GET IN TOUCH</p>
-  <h2>Let's Connect</h2>
-  <p>Have a craving? Get in touch with us.</p>
+  <p class="tagline">LET'S CONNECT</p>
+  <h2>Good Food Is Just A Message Away.</h2>
+  <p>Have a question or craving? Get in touch.</p>
   <a href="https://wa.me/923351725725" target="_blank" rel="noopener">Contact Us</a>
 </section>
 
@@ -152,3 +181,4 @@
 <script src="script.js"></script>
 </body>
 </html>
+
